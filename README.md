@@ -6,7 +6,7 @@
 
 ---
 
-### 🧠 About Me
+###  About Me
 
 - 🔬 My research focuses on **NLP & Topic Modeling for the Tunisian Dialect**, combining contextual embeddings and LLM-based approaches
 - 📊 Experienced in **Business Intelligence**, dashboarding, and data-driven reporting
